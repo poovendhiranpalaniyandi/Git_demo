@@ -1,0 +1,90 @@
+<html>
+    <head>
+        <title>Register Page</title>
+    </head>
+    <body>
+        <form>
+            <table>
+                <h1 style="text-align: center;">Register Page</h1>
+                <tr>
+                    <td class="label">Name : </td>
+                    <td class="input"><input type="text"  name="name" required ></td>
+                </tr>
+                <tr>
+                    <td class="label">Email : </td>
+                    <td class="input"><input type="email" name="name" required></td>
+                </tr>
+                <tr>
+                    <td class="label">Address : </td>
+                    <td class="input"><input type="address" name="address" required></td>
+                </tr>
+                <tr>
+                    <td class="label">DOB : </td>
+                    <td class="input"><input type="date" name="date" required></td>
+                </tr>
+                <tr>
+                    <td class="label">Gender :</td>
+                    <td class="input">
+                    <input type="radio" name="gender" value="male" required/> Male
+                    <input type="radio" name="gender" value="female" required /> Female
+                    </td>
+                </tr>
+                <tr>
+                    <td class="label">Department :</td>
+                    <td class="input">
+                        <select name="department" required>
+                            <option>SELECT</option>
+                            <option>BBA</option>
+                            <option>BSC CS</option>
+                            <option>BCA</option>
+                            <option>BA TAMIL</option>
+                            <option>BCOM</option>
+                            <option>MBA</option>
+                        </select>
+                    </td>
+                </tr>
+                 <tr>
+                    <td class="label">Upload : </td>
+                    <td class="input"><input type="file" name="file" required></td>
+                </tr>
+            </table>
+            <div class="center-button">
+            <input type="submit" name="submit" id="submit" class="center">
+        </div>
+        </form>
+    </body>
+</html>
+<style>
+    
+    body{
+        background-size: cover ;
+        background-color: aqua;
+        background-size:auto;
+    }
+    table{
+        margin: auto;
+        margin-top: 50px;
+    }
+   .center-button {
+        text-align: center;
+        margin-top: 20px;
+    }
+    td{
+        padding: 15px;
+    }
+    td.label {
+      text-align: right;
+    }
+    .input{
+        border-radius: 8px;
+    }
+   .button
+   {
+    margin-left: 50px;
+    padding: 10xx;
+    border-radius: 50px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    cursor: pointer;
+    margin-left: 585px;
+   }
+</style>
